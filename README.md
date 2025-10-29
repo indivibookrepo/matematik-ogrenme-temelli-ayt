@@ -1,0 +1,1 @@
+# matematik-ogrenme-temelli-ayt
